@@ -31,7 +31,7 @@ def checkPage(page):
             m = a[re.search("January|February|March|April|May|June|July|August|September|October|November|December", a, re.I).span()[0]:re.search("January|February|March|April|May|June|July|August|September|October|November|December", a, re.I).span()[1]]
             m = m.capitalize()
             result = f"{d} {m}"
-            if result == "6 January": #Hardcode to avoid January 6 (protests) which are known as "January 6 protests" regardless
+            if result == "6 January": #Hardcode to avoid January 6 (Capitol attack) which is known as the "January 6 attack" regardless
                 result = "January 6" # Turns it back to January 6 (does nothing essentially)
             z = f"{start}{result}{end}"
             page.text = z
